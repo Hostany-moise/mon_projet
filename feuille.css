@@ -1,0 +1,466 @@
+/* ++++++++++++la page pricipale************* */
+*{
+    margin: 0;
+}
+
+header{
+   
+    display: flex;
+    background-color: rgb(45, 83, 233);
+    height: 10vh;
+    padding: 1vh 3vh;
+    justify-content: space-between;
+}
+.logo{
+    color:white;
+    font-weight: bold;
+}
+.logo, .navigation,.barre{
+    margin: 3vh 0px;
+}
+.navigation a{
+   margin: 0px 3vh;
+   text-decoration: none;
+   font-size: 20px;
+   color: white;
+}
+
+/* menu trois barre */
+.barre .b{
+  width: 40px;
+  height: 5px;
+  background-color: white;
+  margin-top: 5px;
+}
+.barre{
+    display: none;
+}
+/* ++++fin menu trois barre+++ */
+
+
+#formation h1{
+   
+    background-color: rgb(66, 66, 241);
+    color: white;
+    padding: 1vh 3vh;
+    border: none;
+    border-radius: 25px;
+    text-align: center;
+    width: 30%;
+    margin: 0 auto;
+     margin-top: 5vh;
+}
+
+.imagefond{
+    background-image: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)), url('./fichiers/\(40\).jpg');
+    height: 80vh;
+    background-size: cover;
+    
+}
+.imagefond h3{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 40vh;
+    font-size: 7vh;
+}
+.secretariatP,.ticP{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 12px;
+}
+.secretariat,.tic{
+    border: none;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px rgb(170, 165, 165);
+    padding: 15px;
+}
+.secretariat h3,.tic h3{
+    text-align: center;
+}
+.secretariat h3,.secretariat p,.tic h3,.tic p{
+    margin: 10px;
+}
+.secretariat p,.tic p{
+    font-size: 18px;
+}
+.form1 h2{
+    margin: 15px;
+    color: rgb(32, 201, 201);
+}
+
+.secretariat a,.tic a{
+    float: right;
+    text-decoration: none;
+   border: none;
+   border-radius: 15px;
+   background-color: rgb(85, 85, 243);
+   color: white;
+   padding: 8px 15px;
+   margin: 15px;
+}
+.secretariat img,.tic img{
+    width: 100%;
+}
+
+.form2,.form1{
+    margin-top: 15vh;
+    width: 95%;
+    margin: 0 auto;
+}
+.form2 h2{
+    border: none;
+    box-shadow: 2px 5px 8px rgb(206, 203, 203);
+    text-align: left;
+    margin: 5vh 0px;
+    color: rgb(55, 222, 222);
+    width: 20%;
+    text-align: center;
+    padding: 10px;
+}
+
+/* ++++++++++++++fin page pricipale+++++++++++++++++++++ */
+/* ++++++++formulaire de connexion++++++++++++++ */
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 95%;
+    margin: 0px auto;
+   
+}
+.content form {
+     background-color: black;
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    border: none;
+    box-shadow: 5px 5px 18px rgb(183, 176, 176);
+    padding: 15px;
+}
+.content h3 {
+    margin: 15px;
+    text-align: center;
+    /* padding-bottom:  3vh; */
+    /* border-bottom: 1px solid rgb(119, 103, 103);  */
+    background-color: rgb(145, 145, 226);
+    padding: 2vh 0px;
+}
+.content form input {
+    margin: 2vh 0px ;
+    height: 30px;
+    border: none;
+    border-bottom: 1px solid aqua;
+    outline: none;
+}
+.content button {
+    border: none;
+    background-color: rgb(120, 120, 242);
+    color: white;
+    border-radius: 15px;
+    padding: 15px;
+    margin-top: 3vh;
+
+
+}
+
+
+
+/* +++++++++++++++++++Pied de page++++++++++++++++++++++ */
+
+footer{
+    display: grid;
+
+   grid-template-columns: repeat(3,1fr);
+    margin-top: 12vh;
+    background-color: rgb(73, 73, 247);
+    padding: 10px;
+   /* height: 100vh; */
+}
+footer .lien a{
+    text-decoration: none;
+    color: white;
+   margin-top: 2vh;
+    display: block;
+}
+.reseau .re img,.local .re img{
+    width: 20px;
+    height: 20px;
+}
+.reseau .re,.local .re{
+    margin: 20px;
+}
+.lien h3,.local h3, .reseau h3{
+    color: white;
+    font-weight: bold;
+    margin-top: 2vh;
+    background-color: white;
+    padding: 10px;
+    color: black;
+}
+.reseau .re a,.local .re span{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* ++++++++++zone de l'icone whatsapp+++++++++++++++ */
+.iconeWthasapp{
+    position: fixed;
+    right: 2vh;
+    top: 68vh;
+}
+.iconeWthasapp img{
+    width: 50px;
+    height: 50px;
+}
+.iconeWthasapp span{
+    background-color: aqua;
+    border: 2px solid black;
+    padding: 15px;
+    border: none;
+    box-shadow: 2px 2px 8px aqua;
+    position: relative;
+    bottom: 2vh;
+}
+
+
+ 
+.navigation.declencher{
+    display: block;
+}
+
+
+/* ++++++++page a propos++++++++++++++++ */
+.propos{
+   
+    width: 95%;
+    box-shadow: 1px 1px 5px aqua;
+    margin: 0 auto;
+     margin-bottom: 62vh;
+}
+.propos h2{
+    color: rgb(35, 215, 215);
+    margin: 15px;
+    font-size: 22px;
+    padding: 15px;
+}
+.propos p{
+    padding: 15px;
+    font-size: 22px;
+}
+
+/* ++++++++++++++zone details formation++++++++++++++++++ */
+.detailsF{
+    width: 95%;
+    margin: 0px auto;
+}
+.detailsF #gtitre{
+    text-align: center;
+    margin: 5vh 0px;
+    font-size: 23px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border: none;
+    background-color: aliceblue;
+    padding: 15px;
+    border-radius: 25px;
+}
+.contenu{
+    margin: 2vh 3vh;
+  
+   
+}
+.contenu #titre{
+    font-size: 5vh;
+    background-color: none;
+    margin-bottom: 3vh;
+}
+.contenu p{
+    font-size: 22px;
+}
+.images{
+     
+     display: grid;
+    grid-template-columns: 1fr 4fr;
+}
+.images img{
+   
+    width: 400px;
+    height: 400px;
+}
+.cout h3{
+    background-color: rgb(69, 69, 242);
+    border-radius: 25px 25px 0 0;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+.cout{
+    margin-top: 3vh;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 12px;
+}
+#post{
+    font-size: 18px;
+    margin-top: 8vh;
+}
+ span a{
+    position: relative;
+    top: 5px;
+    text-decoration: none;
+    background-color: blue;
+    padding: 5px 25px;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    margin-left: 2vh;
+}
+.cout .det p{
+    padding: 10px;
+    text-align: center;
+    font-size: 18px;
+}
+.cout .det{
+    border: 2px solid rgb(240, 237, 237);
+    border-radius: 25px;
+    /* padding: 10px; */
+   box-shadow: 2px 2px solid rgb(24, 20, 20);
+   
+}
+
+/* Creer la responsivité des pages */
+@media screen and (max-width:1024px) {
+ 
+    .images img{
+        width: 100%;
+    }
+    .images{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
+@media screen and (max-width:900px) {
+ 
+    .imagefond h3{
+        font-size: 22px;
+    }
+  .barre{
+        display: block;
+        cursor: pointer;
+    }
+    header{
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+    }
+ 
+    .navigation{
+display: none;
+   position: absolute;
+   top: 75%;
+   width: 100%;
+   background-color: rgb(45, 83, 233);
+   left: 0;
+   transition: all 1s;
+    }
+    .navigation a{
+        display: block;
+        margin-top: 3vh;
+        margin-bottom: 5vh;
+    }   
+}
+@media screen and (max-width:700px) {
+     footer{
+        display: grid;
+
+   grid-template-columns: 1fr;
+ }
+    .cout{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    .cout .det p{
+        padding: 7vh;
+    }
+    .barre{
+        display: block;
+        cursor: pointer;
+    }
+    header{
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+    }
+ 
+    .navigation{
+display: none;
+   position: absolute;
+   top: 75%;
+   width: 100%;
+   background-color: rgb(45, 83, 233);
+   left: 0;
+   transition: all 1s;
+    }
+    .navigation a{
+        display: block;
+        margin-top: 3vh;
+        margin-bottom: 5vh;
+    }
+  .imagefond h3{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 40vh;
+    font-size: 2vh;
+}
+    .secretariatP,.ticP{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 12px;
+}
+
+}
+
+
+
+
+@media screen and (max-width:600px) {
+ 
+ footer{
+        display: grid;
+
+   grid-template-columns: 1fr;
+ }
+#formation h1{
+   
+    background-color: rgb(66, 66, 241);
+    color: white;
+    padding: 1vh 3vh;
+    border: none;
+    border-radius: 25px;
+    text-align: center;
+    width: 92%;
+    margin: 0 auto;
+     margin-top: 5vh;
+}
+
+
+ .imagefond h3{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 40vh;
+    font-size: 2vh;
+}
+    .secretariatP,.ticP{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+    }
